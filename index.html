@@ -134,7 +134,7 @@ nav .links a:hover{background:rgba(20,19,26,.06)}
 
 /* statement */
 .statement{padding:150px 0 120px}
-.statement p{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.4vw,64px);line-height:1.08;letter-spacing:-.03em;margin-top:34px;max-width:1080px}
+.statement #statement{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.4vw,64px);line-height:1.08;letter-spacing:-.03em;margin-top:34px;max-width:1080px}
 .statement .w{opacity:.14;transition:opacity .25s linear}
 .statement .w.on{opacity:1}
 .statement .hl{background:linear-gradient(transparent 62%,var(--yellow) 62%)}
@@ -211,6 +211,22 @@ nav .links a:hover{background:rgba(20,19,26,.06)}
 .bars span:nth-child(2){transition-delay:.1s}.bars span:nth-child(3){transition-delay:.2s}.bars span:nth-child(4){transition-delay:.3s}.bars span:nth-child(5){transition-delay:.4s}
 
 /* roadmap */
+.idea-body{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;margin-top:46px;max-width:1080px}
+.idea-body p{font-size:clamp(18px,1.6vw,21px);color:var(--ink2);line-height:1.6}
+@media (max-width:760px){.idea-body{grid-template-columns:1fr}}
+.idea-tag{display:flex;flex-wrap:wrap;gap:12px;margin-top:44px}
+.idea-tag span{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;padding:10px 20px;border-radius:999px;background:var(--paper2)}
+.idea-tag span:nth-child(1){background:var(--sky)}.idea-tag span:nth-child(2){background:var(--yellow)}.idea-tag span:nth-child(3){background:var(--pink);color:#fff}
+.ms .mo{margin-left:auto;letter-spacing:.06em}
+.ms .topic{font-weight:700;font-size:17px;margin-bottom:6px}
+.ms .bl{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px;max-width:600px}
+.ms .bl li{position:relative;padding-left:26px;color:var(--ink2);line-height:1.5}
+.ms .bl li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--sky);transform:rotate(45deg)}
+.ms.now .bl li::before{background:var(--yellow)}
+.ms.genesis .dot{background:var(--pink)}.ms.genesis .st{background:#ffd3e6}.ms.genesis .bl li::before{background:var(--pink)}
+.ms.genesis > div:last-child{background:linear-gradient(135deg,#fff5fa,#fff);border:1.5px solid #ffc2dc;border-radius:24px;padding:4px 22px 22px;margin-top:-6px}
+.ms.beyond .dot{background:var(--ink)}.ms.beyond .dot svg{stroke:#fff}
+.road-end{margin-top:70px;text-align:center;font-family:var(--display);font-weight:800;font-size:clamp(34px,5vw,72px);letter-spacing:-.04em;line-height:1}
 .road{position:relative}
 .road .rail{position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .road .rail i{position:absolute;inset:0;background:var(--ink);transform-origin:top;transform:scaleY(0)}
@@ -228,6 +244,7 @@ nav .links a:hover{background:rgba(20,19,26,.06)}
 .road-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
 .road-wrap .sec-head{display:block;position:sticky;top:120px;align-self:start;margin:0}
 .road-wrap .sec-head p{margin-top:24px;justify-self:start}
+.road-wrap .sec-head h2{font-size:clamp(38px,4.4vw,64px)}
 @media (max-width:860px){.road-wrap{grid-template-columns:1fr}.road-wrap .sec-head{position:static}}
 
 /* faq */
@@ -532,7 +549,12 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
 <section class="statement">
   <div class="wrap">
     <div class="eyebrow rv"><b>01</b> The idea</div>
-    <p id="statement">Most apps want hours of your day. Poggle wants <span class="hl">a minute.</span> Tap once, close the app and get on with your life. Your session runs on our servers, your pet keeps you company and your team makes every day a little faster.</p>
+    <p id="statement">The best things on the internet start with <span class="hl">a little fun.</span></p>
+    <div class="idea-body">
+      <p class="rv">Remember when the internet was all about sharing memes, having fun and connecting with people? That's the spirit we're bringing to Poggle.</p>
+      <p class="rv">We're building a community where people mine together, invite friends, celebrate milestones and enjoy the journey. Because Poggle isn't just about tapping a button; it's about having fun and growing together.</p>
+    </div>
+    <div class="idea-tag rv"><span>One community.</span><span>Endless memes.</span><span>One Poggle.</span></div>
   </div>
 </section>
 
@@ -656,19 +678,43 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
 <section class="sec" id="roadmap" style="padding-top:40px">
   <div class="wrap road-wrap">
     <div class="sec-head">
-      <div class="eyebrow rv"><b>07</b> Roadmap</div>
-      <h2 class="rv">Built step by step.</h2>
-      <p class="rv">We grow together with our community. Every update is announced openly in the app first.</p>
+      <div class="eyebrow rv"><b>07</b> The evolution roadmap</div>
+      <h2 class="rv">Six months. Six milestones. One growing ecosystem.</h2>
+      <p class="rv">Poggle is evolving beyond a mining app into a community-powered digital ecosystem. Over the next six months, we're building new experiences, strengthening our technology, and preparing for a major new chapter.</p>
     </div>
     <div class="road" id="road">
       <div class="rail"><i id="rail"></i></div>
-      <div class="ms done rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><div class="meta">Phase 1 <span class="st">Done</span></div><h3>App launch</h3><p>Mining sessions, daily rewards, tasks and referrals go live on Android.</p></div></div>
-      <div class="ms done rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><div class="meta">Phase 1 <span class="st">Done</span></div><h3>Meme characters and boosts</h3><p>Collectible meme characters, Pet Mood, upgrades and the daily 2× boost.</p></div></div>
-      <div class="ms now rv"><div class="dot"><svg viewBox="0 0 24 24" fill="#14131A"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></div><div><div class="meta">Phase 2 <span class="st">In progress</span></div><h3>Community growth</h3><p>Weekly leaderboards with prizes, team events and community challenges.</p></div></div>
-      <div class="ms rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/></svg></div><div><div class="meta">Phase 2 <span class="st">Upcoming</span></div><h3>Verified community</h3><p>Account verification and anti-bot checks, so every member is a real person.</p></div></div>
-      <div class="ms rv" style="padding-bottom:0"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2.5 5 6 5 10l-2 5H9l-2-5c0-4 2-7.5 5-10z"/><circle cx="12" cy="10" r="2"/></svg></div><div><div class="meta">Phase 3 <span class="st">Upcoming</span></div><h3>The big update</h3><p>Details will be shared in the app and on our official channels when the time is right.</p></div></div>
+      <div class="ms now rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div><div>
+        <div class="meta">Phase 01 <span class="st">Now</span> <span class="mo">Month 01</span></div>
+        <h3>The Foundation</h3><div class="topic">Infrastructure &amp; Performance</div><p>Building a stronger platform for long-term growth.</p>
+        <ul class="bl"><li>Optimize mining performance and platform stability</li><li>Strengthen account security and anti-abuse systems</li><li>Improve onboarding and dashboard experience</li><li>Enhance mining, referral, and reward systems</li><li>Prepare infrastructure for ecosystem expansion</li></ul></div></div>
+      <div class="ms  rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8 13l-2 8 6-3 6 3-2-8"/></svg></div><div>
+        <div class="meta">Phase 02 <span class="st">Upcoming</span> <span class="mo">Month 02</span></div>
+        <h3>The Poggle Universe</h3><div class="topic">Characters &amp; Digital Collectibles</div><p>Giving Poggle its own recognizable digital identity.</p>
+        <ul class="bl"><li>Introduce the first Poggle character collection</li><li>Launch character levels and progression</li><li>Add achievements and collectible milestones</li><li>Introduce character-based challenges</li><li>Expand customization and in-app experiences</li></ul></div></div>
+      <div class="ms  rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.7-3.4 3-5.2 6-5.2s5.3 1.8 6 5.2"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.4 0 4.2 1.6 4.8 4.3"/></svg></div><div>
+        <div class="meta">Phase 03 <span class="st">Upcoming</span> <span class="mo">Month 03</span></div>
+        <h3>The Community Network</h3><div class="topic">Engagement &amp; Participation</div><p>Making community participation central to Poggle.</p>
+        <ul class="bl"><li>Launch global leaderboards and competitions</li><li>Introduce community missions and challenges</li><li>Expand referral and reward experiences</li><li>Develop seasonal campaigns and achievements</li><li>Strengthen community recognition systems</li></ul></div></div>
+      <div class="ms  rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9L12 2z"/><path d="M12 11l8-4.5M12 11v9M12 11L4 6.5"/></svg></div><div>
+        <div class="meta">Phase 04 <span class="st">Upcoming</span> <span class="mo">Month 04</span></div>
+        <h3>The Economy Architecture</h3><div class="topic">Blockchain &amp; Technical Development</div><p>Building the infrastructure for Poggle&#x27;s next chapter.</p>
+        <ul class="bl"><li>Develop token and blockchain architecture</li><li>Establish the ecosystem&#x27;s economic framework</li><li>Begin smart contract and wallet development</li><li>Design future token distribution infrastructure</li><li>Conduct technical testing and security reviews</li></ul></div></div>
+      <div class="ms  rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div><div>
+        <div class="meta">Phase 05 <span class="st">Upcoming</span> <span class="mo">Month 05</span></div>
+        <h3>The Countdown</h3><div class="topic">Launch Preparation</div><p>Preparing the ecosystem for its biggest milestone.</p>
+        <ul class="bl"><li>Finalize token launch preparations</li><li>Develop eligibility and distribution frameworks</li><li>Prepare account snapshots and verification systems</li><li>Complete security reviews and claim portal testing</li><li>Prepare official launch documentation and announcements</li></ul></div></div>
+      <div class="ms genesis rv"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2.5 5 6 5 10l-2 5H9l-2-5c0-4 2-7.5 5-10z"/><circle cx="12" cy="10" r="2"/><path d="M9 17l-2 4M15 17l2 4"/></svg></div><div>
+        <div class="meta">Phase 06 <span class="st">The big one</span> <span class="mo">Month 06</span></div>
+        <h3>The Genesis</h3><div class="topic">Official Token Reveal &amp; Launch</div><p>The beginning of a new chapter for Poggle.</p>
+        <ul class="bl"><li>Officially reveal Poggle token details</li><li>Announce tokenomics, supply, and allocation</li><li>Reveal the selected blockchain network</li><li>Publish token eligibility and distribution details</li><li>Announce the TGE and launch schedule</li><li>Activate the official claim portal when ready</li><li>Begin eligible community token distribution</li></ul></div></div>
+      <div class="ms beyond rv" style="padding-bottom:0"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div>
+        <div class="meta">Next <span class="st">Ongoing</span></div>
+        <h3>Beyond the first six months</h3><div class="topic">The evolution continues.</div>
+        <ul class="bl"><li>Expand the Poggle character universe</li><li>Introduce additional token utilities and ecosystem features</li><li>Explore strategic partnerships and integrations</li><li>Develop new community-driven experiences</li><li>Continue platform optimization and ecosystem expansion</li></ul></div></div>
     </div>
   </div>
+  <div class="wrap"><div class="road-end rv">Poggle — a universe built to grow.</div></div>
 </section>
 
 <section class="sec" id="faq" style="padding-top:40px">
