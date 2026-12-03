@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Poggle Network: the meme-mining app</title>
-<meta name="description" content="Poggle Network is a light, fun mining app. Start a session with one tap, keep your meme pet happy, open daily boxes and grow your team.">
+<meta name="description" content="Poggle Network is a light, fun mining app. Start a session with one tap, keep your meme pet happy, wake your Sleepy Pogs, hatch Mystery Eggs and grow your team.">
 <meta name="theme-color" content="#FBF8F1">
 <link rel="icon" type="image/png" href="assets/favicon.png?v=2">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
@@ -171,9 +171,9 @@ nav .links a:hover{background:rgba(20,19,26,.06)}
 .tile h3{font-size:30px;letter-spacing:-.03em}
 .tile p{color:var(--ink2);margin-top:8px;max-width:360px}
 .t1{grid-column:span 4;background:var(--sky)}.t2{grid-column:span 2;background:var(--pink);color:#fff}.t2 p{color:rgba(255,255,255,.88)}
-.t3{grid-column:span 2;background:var(--yellow)}.t4{grid-column:span 2}.t5{grid-column:span 2;background:var(--ink);color:var(--paper)}.t5 p{color:rgba(251,248,241,.7)}
-@media (max-width:960px){.bento{grid-template-columns:repeat(2,1fr)}.t1{grid-column:span 2}.t2,.t3,.t4,.t5{grid-column:span 1}}
-@media (max-width:620px){.bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5{grid-column:span 1}}
+.t3{grid-column:span 2;background:var(--yellow)}.t6{grid-column:span 4;background:#D9CCFF}.t4{grid-column:span 3}.t5{grid-column:span 3;background:var(--ink);color:var(--paper)}.t5 p{color:rgba(251,248,241,.7)}
+@media (max-width:960px){.bento{grid-template-columns:repeat(2,1fr)}.t1,.t6{grid-column:span 2}.t2,.t3,.t4,.t5{grid-column:span 1}}
+@media (max-width:620px){.bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:span 1}}
 
 .meter{background:rgba(20,19,26,.1);height:14px;border-radius:99px;overflow:hidden;max-width:520px}
 .meter i{display:block;height:100%;width:0;background:var(--ink);border-radius:inherit;transition:width 2.4s var(--ease) .3s}
@@ -197,6 +197,34 @@ nav .links a:hover{background:rgba(20,19,26,.06)}
 .gift .b::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:10px;margin-left:-5px;background:var(--pink)}
 @keyframes shake{0%,70%,100%{transform:none}74%{transform:rotate(-6deg)}78%{transform:rotate(6deg)}82%{transform:rotate(-4deg)}86%{transform:rotate(0)}}
 @keyframes lid{0%,86%,100%{transform:none}90%{transform:translateY(-14px) rotate(-14deg)}95%{transform:translateY(-4px) rotate(-4deg)}}
+
+.pogs{display:flex;gap:10px;align-items:flex-end;position:relative}
+.pog{width:84px;height:84px;transform-origin:50% 92%;animation:breathe 3.2s ease-in-out infinite}
+.pog:nth-child(2){animation-delay:-1.6s}
+@keyframes breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.04,.95)}}
+.zz{position:absolute;font-family:var(--display);font-weight:800;color:var(--ink);opacity:0;animation:zz 3.6s ease-out infinite;pointer-events:none}
+.zz.a{left:58px;top:-6px;font-size:18px}.zz.b{left:150px;top:-2px;font-size:15px;animation-delay:1.8s}
+@keyframes zz{0%{opacity:0;transform:translate(0,6px) scale(.7)}25%{opacity:1}100%{opacity:0;transform:translate(16px,-34px) scale(1.15)}}
+.t6{flex-direction:row;align-items:center}
+.t6 .eggtxt{flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{background:#fff;border:2px solid var(--ink);border-radius:99px;padding:5px 11px;font-size:13px;font-weight:700}
+.chips .lg{background:var(--pink);color:#fff}
+.eggbox{position:relative;width:200px;height:220px;flex:none;display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.eggbox .glow{position:absolute;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#FFF4C7 0 55%,transparent 70%)}
+.eggbox svg.egg{position:relative;width:150px;height:187px;transform-origin:50% 95%;animation:wob 2.8s ease-in-out infinite}
+.eggbox.hit svg.egg{animation:knock .35s ease}
+@keyframes wob{0%,62%,100%{transform:none}68%{transform:rotate(-7deg)}74%{transform:rotate(6deg)}80%{transform:rotate(-4deg)}86%{transform:rotate(2deg)}}
+@keyframes knock{30%{transform:scale(1.07,.93) rotate(-4deg)}65%{transform:scale(.97,1.04) rotate(3deg)}}
+.egg .ck{opacity:0;transition:opacity .2s}.egg .ck.on{opacity:1}
+.spark{position:absolute;width:10px;height:10px;background:var(--yellow);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:tw 2.4s ease-in-out infinite}
+.spark.s1{left:22px;top:40px}.spark.s2{right:18px;top:70px;animation-delay:.8s;background:var(--pink)}.spark.s3{right:40px;bottom:36px;animation-delay:1.6s;background:#fff}
+@keyframes tw{0%,100%{transform:scale(.3);opacity:.2}50%{transform:scale(1.3) rotate(45deg);opacity:1}}
+.prize{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%) scale(.4);opacity:0;background:var(--yellow);border:3px solid var(--ink);border-radius:16px;padding:8px 14px;font-family:var(--display);font-weight:800;font-size:20px;white-space:nowrap;box-shadow:0 4px 0 var(--ink);pointer-events:none}
+.prize.on{animation:eggpop 1.8s var(--ease) forwards}
+@keyframes eggpop{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}20%{opacity:1;transform:translate(-50%,-90%) scale(1.1)}80%{opacity:1;transform:translate(-50%,-100%) scale(1)}100%{opacity:0;transform:translate(-50%,-120%) scale(.9)}}
+.eggbox .hint{position:absolute;bottom:-4px;font-size:12px;font-weight:700;color:var(--ink2)}
+@media (max-width:620px){.t6{flex-direction:column-reverse;align-items:stretch}.t6 .eggbox{align-self:center}}
 
 .orbit{position:relative;width:150px;height:150px;margin:6px 0 0 6px}
 .orbit .c{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:var(--sky);display:grid;place-items:center;font-family:var(--display);font-weight:800}
@@ -462,7 +490,7 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
   .wm>span{transform:none}.ring,#fx,.coins,.twinkle{display:none}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv,.fade{opacity:1;transform:none}.line>span{transform:none}.squig path{stroke-dashoffset:0}
-  .statement .w{opacity:1}.intro{display:none}.meter i{width:72%}.bars span{height:var(--h)}
+  .statement .w{opacity:1}.intro{display:none}.meter i{width:72%}.bars span{height:var(--h)}.prize.on{opacity:1;transform:translate(-50%,-100%)}
 }
 </style>
 </head>
@@ -553,15 +581,15 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
         <div class="ring"></div>
         <div class="device"><div class="frame"><div class="screen">
           <img class="on" src="assets/screen-mining.webp" alt="Mining screen" width="560" height="1244">
-          <img src="assets/screen-pet.webp" alt="Pet Mood and daily boxes" width="560" height="1244">
+          <img src="assets/screen-pet.webp" alt="Pet Mood and Sleepy Pogs" width="560" height="1244">
           <img src="assets/screen-rewards.webp" alt="Daily rewards" width="560" height="1244">
           <img src="assets/screen-team.webp" alt="Invite friends" width="560" height="1244">
         </div></div></div>
       </div>
       <div class="steps">
         <div class="stp on" data-i="0"><span class="n">STEP 01</span><h3>Tap to mine</h3><p>Start a session with one tap and close the app. Points are added to your balance automatically when the session ends.</p><img class="shot" src="assets/screen-mining.webp" alt="" loading="lazy"></div>
-        <div class="stp" data-i="1"><span class="n">STEP 02</span><h3>Keep your pet happy</h3><p>Feed and play with your meme pet. A happy pet gives your mining a speed bonus, and two reward boxes wait for you every day.</p><img class="shot" src="assets/screen-pet.webp" alt="" loading="lazy"></div>
-        <div class="stp" data-i="2"><span class="n">STEP 03</span><h3>Claim your daily rewards</h3><p>Check in every day to build your streak. The longer the streak, the bigger the reward.</p><img class="shot" src="assets/screen-rewards.webp" alt="" loading="lazy"></div>
+        <div class="stp" data-i="1"><span class="n">STEP 02</span><h3>Keep your pet happy</h3><p>Feed and play with your meme pet. A happy pet gives your mining a speed bonus, and two Sleepy Pogs wait to be woken up every day.</p><img class="shot" src="assets/screen-pet.webp" alt="" loading="lazy"></div>
+        <div class="stp" data-i="2"><span class="n">STEP 03</span><h3>Claim your daily rewards</h3><p>Check in every day to build your streak, solve the Daily Combo and hatch your Mystery Eggs.</p><img class="shot" src="assets/screen-rewards.webp" alt="" loading="lazy"></div>
         <div class="stp" data-i="3"><span class="n">STEP 04</span><h3>Grow your team</h3><p>Invite your friends with your code. Every active teammate makes your mining faster.</p><img class="shot" src="assets/screen-team.webp" alt="" loading="lazy"></div>
       </div>
     </div>
@@ -587,8 +615,13 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
         <div><h3>Pet Mood</h3><p>Look after your meme pet. Happy pet, faster mining.</p><div class="mood" style="margin-top:16px"><span class="f"></span><span class="f"></span><span class="f"></span><span class="f"></span><span></span></div></div>
       </div>
       <div class="tile t3 rv">
-        <div class="boxes" aria-hidden="true"><div class="gift"><div class="b"></div><div class="l"></div></div><div class="gift"><div class="b"></div><div class="l"></div></div></div>
-        <div><h3>Daily boxes</h3><p>Two surprise boxes every day: points, pet food or a mining boost.</p></div>
+        <div class="pogs" aria-hidden="true"><svg class="pog" viewBox="0 0 100 100"><ellipse cx="50" cy="94" rx="28" ry="4" fill="#14131A" opacity=".15"/><path d="M28 30C24 16 30 8 36 5c-1 9 2 15 8 20z" fill="#FFD23F" stroke="#14131A" stroke-width="3.5" stroke-linejoin="round"/><path d="M72 30c4-14-2-22-8-25 1 9-2 15-8 20z" fill="#FFD23F" stroke="#14131A" stroke-width="3.5" stroke-linejoin="round"/><path d="M50 18c26 0 38 20 38 42 0 14-4 24-10 28-4 3-6-2-10 0s-4 6-10 5-4-5-10-5-6 6-12 4-4-6-10-4c-8 2-14-10-14-28 0-22 12-42 38-42z" fill="#5CC8FA" stroke="#14131A" stroke-width="4" stroke-linejoin="round"/><ellipse cx="31" cy="32" rx="7" ry="4" transform="rotate(-30 31 32)" fill="#fff" opacity=".7"/><circle cx="22" cy="60" r="4" fill="#1E9BE0"/><circle cx="27" cy="74" r="3" fill="#1E9BE0"/><circle cx="79" cy="66" r="3.5" fill="#1E9BE0"/><path d="M38 50c6 7 20 7 26 0" stroke="#14131A" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M44 70c4 3 10 3 14 0" stroke="#14131A" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="30" cy="62" rx="5" ry="3" fill="#FF5FA2" opacity=".5"/><ellipse cx="72" cy="62" rx="5" ry="3" fill="#FF5FA2" opacity=".5"/></svg><svg class="pog" viewBox="0 0 100 100"><ellipse cx="50" cy="94" rx="28" ry="4" fill="#14131A" opacity=".15"/><path d="M28 30C24 16 30 8 36 5c-1 9 2 15 8 20z" fill="#FFD23F" stroke="#14131A" stroke-width="3.5" stroke-linejoin="round"/><path d="M72 30c4-14-2-22-8-25 1 9-2 15-8 20z" fill="#FFD23F" stroke="#14131A" stroke-width="3.5" stroke-linejoin="round"/><path d="M50 18c26 0 38 20 38 42 0 14-4 24-10 28-4 3-6-2-10 0s-4 6-10 5-4-5-10-5-6 6-12 4-4-6-10-4c-8 2-14-10-14-28 0-22 12-42 38-42z" fill="#FF7FB6" stroke="#14131A" stroke-width="4" stroke-linejoin="round"/><ellipse cx="31" cy="32" rx="7" ry="4" transform="rotate(-30 31 32)" fill="#fff" opacity=".7"/><circle cx="22" cy="60" r="4" fill="#E0458A"/><circle cx="27" cy="74" r="3" fill="#E0458A"/><circle cx="79" cy="66" r="3.5" fill="#E0458A"/><path d="M38 50c6 7 20 7 26 0" stroke="#14131A" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M44 70c4 3 10 3 14 0" stroke="#14131A" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="30" cy="62" rx="5" ry="3" fill="#FF5FA2" opacity=".5"/><ellipse cx="72" cy="62" rx="5" ry="3" fill="#FF5FA2" opacity=".5"/></svg><span class="zz a">z</span><span class="zz b">z</span></div>
+        <div><h3>Sleepy Pogs</h3><p>Two little Pogs nap on your home screen. Wake them up every day for points, pet food or a mining boost.</p></div>
+      </div>
+      <div class="tile t6 rv">
+        <div class="eggtxt"><h3>Mystery Egg</h3><p>Two eggs to hatch every day. Tap until it cracks and see what's inside: common, rare or a legendary 250 POGL.</p>
+          <div class="chips"><span>+5–25 POGL</span><span>Rare +30–80</span><span class="lg">Legendary 250</span><span>Pet treat</span><span>Boost</span></div></div>
+        <div class="eggbox" id="eggbox" role="button" tabindex="0" aria-label="Tap the egg"><div class="glow"></div><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><svg class="egg" viewBox="0 0 120 150" aria-hidden="true"><defs><linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6D6"/><stop offset="1" stop-color="#FFD9A8"/></linearGradient></defs><ellipse cx="60" cy="144" rx="38" ry="5" fill="#14131A" opacity=".15"/><path d="M60 6C92 6 112 58 112 92c0 32-22 50-52 50S8 124 8 92C8 58 28 6 60 6z" fill="url(#shell)" stroke="#14131A" stroke-width="4.5"/><ellipse cx="38" cy="58" rx="9" ry="12" fill="#FF86B9" opacity=".9"/><ellipse cx="84" cy="44" rx="7" ry="9" fill="#9ED8FF"/><ellipse cx="80" cy="104" rx="11" ry="9" fill="#FFD23F"/><ellipse cx="34" cy="112" rx="7" ry="6" fill="#9B7BFF" opacity=".85"/><path d="M42 26c-6 8-8 16-8 22" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8" fill="none"/><path class="ck" d="M60 22 L55 36 L63 44 L57 58" stroke="#14131A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="ck" d="M28 70 L40 74 L36 86 L48 92" stroke="#14131A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="ck" d="M92 66 L80 72 L86 84 L74 92" stroke="#14131A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="ck" d="M57 58 L50 70 L60 78" stroke="#14131A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="ck" d="M48 92 L58 100 L52 112" stroke="#14131A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path class="ck" d="M74 92 L66 104 L72 116" stroke="#14131A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><div class="prize" id="eggprize"></div><span class="hint">Tap me!</span></div>
       </div>
       <div class="tile t4 rv">
         <div class="orbit" aria-hidden="true"><div class="r"><span></span><span></span><span></span></div><div class="c">You</div></div>
@@ -709,7 +742,7 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
       <p class="rv">Can't find your answer? Write to us at <a href="mailto:support@poggle.network">support@poggle.network</a> or use the support chat in the app.</p>
     </div>
     <div class="qs rv">
-      <div class="q"><button aria-expanded="false">Is Poggle Network free?<span class="pm"></span></button><div class="a"><div><p>Yes. The app is free to download and use. It's supported by optional ads that unlock extras like reward boxes and boosts.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">Is Poggle Network free?<span class="pm"></span></button><div class="a"><div><p>Yes. The app is free to download and use. It's supported by optional ads that unlock extras like Sleepy Pogs, Mystery Eggs and boosts.</p></div></div></div>
       <div class="q"><button aria-expanded="false">Does mining drain my battery?<span class="pm"></span></button><div class="a"><div><p>No. Your session runs on our servers, not on your phone. You can start it and close the app straight away.</p></div></div></div>
       <div class="q"><button aria-expanded="false">What are POGL?<span class="pm"></span></button><div class="a"><div><p>POGL are the points you earn in Poggle Network by mining, completing tasks, hatching eggs and growing your team. Stay active every day to grow your balance.</p></div></div></div>
       <div class="q"><button aria-expanded="false">Can I have more than one account?<span class="pm"></span></button><div class="a"><div><p>No. It's one account per person. Multiple accounts, bots and cheating lead to a permanent ban, so the leaderboards stay fair.</p></div></div></div>
@@ -1051,6 +1084,22 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
     if (open) { q.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
   }); });
 })();
+
+  // Mystery Egg tile: tap to crack, then a prize pops out
+  (function(){
+    var box=document.getElementById('eggbox'); if(!box) return;
+    var cks=box.querySelectorAll('.ck'), pr=document.getElementById('eggprize'), n=0, busy=false;
+    var prizes=['+12 POGL','+18 POGL','Rare +64 POGL','Pet treat','2× Boost','+9 POGL','LEGENDARY 250'];
+    function tap(){
+      if(busy) return; box.classList.remove('hit'); void box.offsetWidth; box.classList.add('hit');
+      if(n<cks.length){cks[n].classList.add('on'); n++; if(n<cks.length) return;}
+      busy=true; pr.textContent=prizes[Math.floor(Math.random()*prizes.length)];
+      pr.classList.remove('on'); void pr.offsetWidth; pr.classList.add('on');
+      setTimeout(function(){ n=0; cks.forEach(function(c){c.classList.remove('on');}); busy=false; },1900);
+    }
+    box.addEventListener('click',tap);
+    box.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();tap();} });
+  })();
 </script>
 </body>
 </html>
