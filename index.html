@@ -6,11 +6,11 @@
 <title>Poggle Network: the meme-mining app</title>
 <meta name="description" content="Poggle Network is a light, fun mining app. Start a session with one tap, keep your meme pet happy, open daily boxes and grow your team.">
 <meta name="theme-color" content="#FBF8F1">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="assets/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <meta property="og:title" content="Poggle Network">
 <meta property="og:description" content="Start a mining session with one tap. Keep your meme pet happy. Grow your team.">
-<meta property="og:image" content="https://poggle.network/assets/og-image.png">
+<meta property="og:image" content="https://poggle.network/assets/og-image.png?v=2">
 <meta property="og:url" content="https://poggle.network/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -117,7 +117,7 @@ nav .links a:hover{background:rgba(20,19,26,.06)}
 .chip.c1{left:-70px;top:120px}.chip.c2{right:-64px;top:300px}
 @media (max-width:520px){.chip.c1{left:-26px}.chip.c2{right:-22px}}
 .peek{position:absolute;width:150px;right:-6px;bottom:30px;transform:translateZ(90px);cursor:pointer}
-.peek svg{width:100%;overflow:visible;animation:sway 5s ease-in-out infinite;transform-origin:40% 95%}
+.peek img{width:100%;height:auto;animation:sway 5s ease-in-out infinite;transform-origin:40% 95%;filter:drop-shadow(0 12px 14px rgba(20,19,26,.25))}
 @media (max-width:520px){.peek{width:120px;right:-20px}}
 @keyframes sway{50%{transform:rotate(-5deg) translateY(-4px)}}
 .scrollcue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:24px;height:38px;border:1.5px solid var(--ink2);border-radius:12px;opacity:.6}
@@ -467,14 +467,14 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
 </style>
 </head>
 <body>
-<div class="intro" id="intro" aria-hidden="true"><img src="assets/poggle-icon.png" alt=""></div>
+<div class="intro" id="intro" aria-hidden="true"><img src="assets/poggle-icon.png?v=2" alt=""></div>
 <div class="progress" id="progress"></div>
 <canvas id="fx" aria-hidden="true"></canvas>
 <div class="ring" id="ring" aria-hidden="true"></div>
 
 <nav id="nav">
   <div class="bar">
-    <a class="logo" href="#top"><img src="assets/poggle-icon.png" alt="" width="34" height="34">Poggle</a>
+    <a class="logo" href="#top"><img src="assets/poggle-icon.png?v=2" alt="" width="34" height="34">Poggle</a>
     <div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#speed">Speed lab</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
     <a class="btn small" href="#download">Get the app</a>
   </div>
@@ -510,23 +510,7 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
         <div class="frame"><div class="screen"><img src="assets/screen-mining.webp" alt="Poggle Network mining screen" width="560" height="1244"></div></div>
         <div class="chip c1"><span class="ic" style="background:var(--yellow)"><svg viewBox="0 0 24 24" fill="none" stroke="#14131A" stroke-width="2.4" stroke-linecap="round"><path d="M14 4l6 6M3 21l10-10M15 3c3 0 6 3 6 6"/></svg></span><span><span class="k">Mining now</span><span class="v" id="ticker">1,284.25731</span></span></div>
         <div class="chip c2"><span class="ic" style="background:var(--pink)"><svg viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><span><span class="k">Boost</span><span class="v">2× · 4h</span></span></div>
-        <div class="peek" id="peek" title="Hi!">
-          <svg viewBox="0 0 220 200" aria-hidden="true"><g transform="translate(6 4)">
-            <path transform="translate(6 7)" d="M60 32H112A52 52 0 0 1 112 136H98V158Q98 168 92 170Q86 172 86 178Q86 184 80 184Q74 184 74 177Q74 170 66 170Q60 170 58 176Q55 182 50 178Q46 174 46 166V46A14 14 0 0 1 60 32Z" fill="#14131A"/>
-            <path d="M64 37Q58 14 74 6Q72 21 82 34Z" fill="#FFD23F" stroke="#14131A" stroke-width="5" stroke-linejoin="round"/>
-            <path d="M124 34Q128 12 146 10Q136 22 138 40Z" fill="#FFD23F" stroke="#14131A" stroke-width="5" stroke-linejoin="round"/>
-            <path d="M60 32H112A52 52 0 0 1 112 136H98V158Q98 168 92 170Q86 172 86 178Q86 184 80 184Q74 184 74 177Q74 170 66 170Q60 170 58 176Q55 182 50 178Q46 174 46 166V46A14 14 0 0 1 60 32Z" fill="#9ED8FF" stroke="#14131A" stroke-width="7" stroke-linejoin="round"/>
-            <circle cx="62" cy="128" r="6" fill="#6CC2F5"/><circle cx="74" cy="152" r="4" fill="#6CC2F5"/><circle cx="58" cy="58" r="4.5" fill="#6CC2F5"/><circle cx="152" cy="112" r="4.5" fill="#6CC2F5"/>
-            <circle cx="112" cy="78" r="29" fill="#FFFFFF" stroke="#14131A" stroke-width="6"/>
-            <g id="pupil"><circle cx="114" cy="80" r="16" fill="#FF5FA2"/><circle cx="115" cy="81" r="8.5" fill="#14131A"/><circle cx="120" cy="74" r="4.2" fill="#FFFFFF"/></g>
-            <ellipse id="lid" cx="112" cy="78" rx="26.5" ry="0" fill="#9ED8FF"/>
-            <path d="M82 54Q110 36 142 52" fill="none" stroke="#14131A" stroke-width="8" stroke-linecap="round"/>
-            <path d="M66 112Q104 142 146 112Q106 124 66 112Z" fill="#14131A" stroke="#14131A" stroke-width="5" stroke-linejoin="round"/>
-            <rect x="84" y="114" width="9" height="8" rx="1.5" fill="#FFFFFF"/><rect x="118" y="115" width="9" height="8" rx="1.5" fill="#FFFFFF"/>
-            <path d="M98 124Q96 144 107 145Q118 145 116 124Z" fill="#FF5FA2" stroke="#14131A" stroke-width="4" stroke-linejoin="round"/>
-            <path d="M107 130V139" stroke="#C2346F" stroke-width="2.5" stroke-linecap="round"/>
-          </g></svg>
-        </div>
+        <div class="peek" id="peek" title="Hi!"><img src="assets/poggle-mascot.png" alt="" aria-hidden="true" width="150" height="187"></div>
       </div>
     </div>
   </div>
@@ -763,7 +747,7 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div class="about"><a class="logo" href="#top"><img src="assets/poggle-icon.png" alt="" width="34" height="34">Poggle Network</a><p>Mine memes. Stack points. Have fun.</p></div>
+      <div class="about"><a class="logo" href="#top"><img src="assets/poggle-icon.png?v=2" alt="" width="34" height="34">Poggle Network</a><p>Mine memes. Stack points. Have fun.</p></div>
       <div><h4>App</h4><ul><li><a href="#how">How it works</a></li><li><a href="#features">Features</a></li><li><a href="#speed">Speed lab</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#download">Download</a></li></ul></div>
       <div><h4>Legal</h4><ul><li><a href="https://mememiner-production.up.railway.app/privacy">Privacy policy</a></li><li><a href="https://mememiner-production.up.railway.app/terms">Terms of use</a></li><li><a href="https://mememiner-production.up.railway.app/delete-account">Delete account</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="mailto:support@poggle.network">support@poggle.network</a></li></ul></div>
@@ -848,8 +832,8 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
     t2.textContent = v2.toFixed(5);
   }, 120);
 
-  // hero: 3D tilt, monster eye follows the cursor, random blinks, click to hop
-  var stage = $('#stage'), device = $('#device'), pupil = $('#pupil'), peek = $('#peek');
+  // hero: 3D tilt, mascot leans toward the cursor, click to hop
+  var stage = $('#stage'), device = $('#device'), peek = $('#peek');
   if (!reduce && fine) {
     addEventListener('mousemove', function(e){
       var b = stage.getBoundingClientRect();
@@ -858,10 +842,10 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
       device.style.transform = 'rotateY(' + (dx * 16).toFixed(2) + 'deg) rotateX(' + (-dy * 12).toFixed(2) + 'deg)';
       var eb = peek.getBoundingClientRect(), ex = eb.left + eb.width * .53, ey = eb.top + eb.height * .41;
       var a = Math.atan2(e.clientY - ey, e.clientX - ex), d = Math.min(9, Math.hypot(e.clientX - ex, e.clientY - ey) / 30);
-      pupil.setAttribute('transform', 'translate(' + (Math.cos(a) * d - 2).toFixed(2) + ' ' + (Math.sin(a) * d - 2).toFixed(2) + ')');
+      var mi = peek.querySelector('img'); if (mi) mi.style.translate = (Math.cos(a) * d * 0.8).toFixed(1) + 'px ' + (Math.sin(a) * d * 0.5).toFixed(1) + 'px';
     });
   }
-  if (!reduce) (function blink(){ setTimeout(function(){ var lid = $('#lid'), t0 = performance.now(); (function f(t){ var k = Math.min(1, (t - t0) / 220); lid.setAttribute('ry', (26.5 * Math.sin(k * Math.PI)).toFixed(2)); if (k < 1) requestAnimationFrame(f); else { lid.setAttribute('ry', '0'); blink(); } })(t0); }, 2200 + Math.random() * 3000); })();
+  // (the mascot is an image now: it leans toward the cursor instead of blinking)
   peek.addEventListener('click', function(){
     if (reduce || !peek.animate) return;
     peek.animate([{transform:'translateZ(90px)'},{transform:'translateZ(90px) translateY(-28px) rotate(-8deg)'},{transform:'translateZ(90px)'}], {duration:600, easing:'cubic-bezier(.22,1,.36,1)'});
