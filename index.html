@@ -538,9 +538,9 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
   <div class="wrap">
     <div class="row">
       <div class="num rv"><div class="v" data-count="1">0</div><div class="l">tap starts a full mining session</div></div>
-      <div class="num rv"><div class="v"><span data-count="24">0</span><em>h</em></div><div class="l">per session, longer with upgrades</div></div>
+      <div class="num rv"><div class="v"><span data-count="12">0</span><em>h</em></div><div class="l">per session, longer with upgrades</div></div>
       <div class="num rv"><div class="v"><span data-count="2">0</span><em>×</em></div><div class="l">daily boost for 4 hours</div></div>
-      <div class="num rv"><div class="v"><em>+</em><span data-count="10">0</span><em>%</em></div><div class="l">speed for every active friend</div></div>
+      <div class="num rv"><div class="v"><em>+</em><span data-count="5">0</span><em>%</em></div><div class="l">speed for every active friend</div></div>
       <div class="num rv"><div class="v" data-count="5">0</div><div class="l">meme characters to collect</div></div>
     </div>
   </div>
@@ -637,7 +637,7 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
     <div class="lab">
       <div class="panel rv">
         <div class="ctl"><div class="lbl">Character</div><div class="seg" id="chars"><button data-m="1" aria-pressed="true"><img class="ce" src="assets/chars/moonkey.png" alt="" width="22" height="22">Moonkey</button><button data-m="1.2" aria-pressed="false"><img class="ce" src="assets/chars/rocket-cat.png" alt="" width="22" height="22">Rocket Cat</button><button data-m="1.5" aria-pressed="false"><img class="ce" src="assets/chars/diamond-duck.png" alt="" width="22" height="22">Diamond Duck</button><button data-m="2" aria-pressed="false"><img class="ce" src="assets/chars/laser-llama.png" alt="" width="22" height="22">Laser Llama</button><button data-m="3" aria-pressed="false"><img class="ce" src="assets/chars/galaxy-frog.png" alt="" width="22" height="22">Galaxy Frog</button></div></div>
-        <div class="ctl"><div class="lbl"><span>Active friends <small>+10% each, up to +200%</small></span><output id="o-ref">0</output></div><input type="range" id="ref" min="0" max="25" value="3"></div>
+        <div class="ctl"><div class="lbl"><span>Active friends <small>+5% each, up to +200%</small></span><output id="o-ref">0</output></div><input type="range" id="ref" min="0" max="45" value="3"></div>
         <div class="ctl"><div class="lbl"><span>Turbo Pickaxe <small>+10% per level</small></span><output id="o-tp">Lv 0</output></div><input type="range" id="tp" min="0" max="10" value="2"></div>
         <div class="ctl"><div class="lbl"><span>Hype Engine <small>+25% per level</small></span><output id="o-he">Lv 0</output></div><input type="range" id="he" min="0" max="5" value="0"></div>
         <div class="ctl"><div class="lbl"><span>Meme Battery <small>+1 hour per level</small></span><output id="o-mb">Lv 0</output></div><input type="range" id="mb" min="0" max="6" value="0"></div>
@@ -645,12 +645,12 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
       </div>
       <div class="result rv">
         <div><div class="k">Speed</div><div class="big"><span id="r-rate">0</span><small>POGL / hour</small></div></div>
-        <div class="split"><div><b id="r-sess">0</b><span>per session</span></div><div><b id="r-hours">24h</b><span>session length</span></div></div>
+        <div class="split"><div><b id="r-sess">0</b><span>per session</span></div><div><b id="r-hours">12h</b><span>session length</span></div></div>
         <div><div class="k" style="margin-bottom:12px">Where your speed comes from</div>
           <div class="stack"><i id="s-base" style="background:var(--paper)"></i><i id="s-char" style="background:var(--sky)"></i><i id="s-up" style="background:var(--purple)"></i><i id="s-ref" style="background:var(--green)"></i><i id="s-pet" style="background:var(--pink)"></i></div>
           <div class="legend" style="margin-top:12px"><span><i style="background:var(--paper)"></i>Base</span><span><i style="background:var(--sky)"></i>Character</span><span><i style="background:var(--purple)"></i>Upgrades</span><span><i style="background:var(--green)"></i>Team</span><span><i style="background:var(--pink)"></i>Pet</span></div>
         </div>
-        <p class="fine">Example based on the app's current settings, with a base speed of 1 POGL per hour. Numbers can change with updates; the app always shows your live speed. POGL are in-app points with no cash value.</p>
+        <p class="fine">Example based on the app's current settings, with a base speed of 0.53 POGL per hour. Numbers can change with updates; the app always shows your live speed. POGL are in-app points with no cash value.</p>
       </div>
     </div>
   </div>
@@ -729,8 +729,8 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
       <div class="q"><button aria-expanded="false">Does mining drain my battery?<span class="pm"></span></button><div class="a"><div><p>No. Your session runs on our servers, not on your phone. You can start it and close the app straight away.</p></div></div></div>
       <div class="q"><button aria-expanded="false">What are POGL?<span class="pm"></span></button><div class="a"><div><p>POGL are in-app reward points for fun and engagement. They have no cash value and cannot be withdrawn, sold or exchanged.</p></div></div></div>
       <div class="q"><button aria-expanded="false">Can I have more than one account?<span class="pm"></span></button><div class="a"><div><p>No. It's one account per person. Multiple accounts, bots and cheating lead to a permanent ban, so the leaderboards stay fair.</p></div></div></div>
-      <div class="q"><button aria-expanded="false">How long does a mining session last?<span class="pm"></span></button><div class="a"><div><p>A session lasts 24 hours. The Meme Battery upgrade makes it longer. When it ends, your points are added automatically and you can start the next one.</p></div></div></div>
-      <div class="q"><button aria-expanded="false">How do invites work?<span class="pm"></span></button><div class="a"><div><p>Share your invite code. Every friend who is mining at the same time adds +10% to your speed, up to +200%. Invite bonuses are paid once your friend verifies their account.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">How long does a mining session last?<span class="pm"></span></button><div class="a"><div><p>A session lasts 12 hours. The Meme Battery upgrade makes it longer. When it ends, your points are added automatically and you can start the next one.</p></div></div></div>
+      <div class="q"><button aria-expanded="false">How do invites work?<span class="pm"></span></button><div class="a"><div><p>Share your invite code. Every friend who is mining at the same time adds +5% to your speed, up to +200%. Invite bonuses are paid once your friend verifies their account.</p></div></div></div>
       <div class="q"><button aria-expanded="false">What happens if I miss a day?<span class="pm"></span></button><div class="a"><div><p>Your daily check-in streak starts again from day 1. Your balance, characters and upgrades are not affected.</p></div></div></div>
       <div class="q"><button aria-expanded="false">Is there an iPhone version?<span class="pm"></span></button><div class="a"><div><p>Not yet. Poggle Network is on Android right now. We'll announce other platforms in the app when they're ready.</p></div></div></div>
       <div class="q"><button aria-expanded="false">How is my data protected?<span class="pm"></span></button><div class="a"><div><p>Your data is encrypted in transit and never sold. You can delete your account at any time in the app, or from our account deletion page.</p></div></div></div>
@@ -908,13 +908,13 @@ input[type=range]:focus-visible{outline:2px solid var(--pink);outline-offset:4px
   function calc(){
     var ref = +out.ref.value, tp = +out.tp.value, he = +out.he.value, mb = +out.mb.value;
     var pet = $('#pet').getAttribute('aria-pressed') === 'true', boost = $('#boost').getAttribute('aria-pressed') === 'true';
-    var refPct = Math.min(ref * 10, 200), upPct = tp * 10 + he * 25, petPct = pet ? 10 : 0;
-    var rate = 1 * charM * (1 + (upPct + refPct + petPct) / 100), hours = 24 + mb;
+    var BASE = 0.53, refPct = Math.min(ref * 5, 200), upPct = tp * 10 + he * 25, petPct = pet ? 10 : 0;
+    var rate = BASE * charM * (1 + (upPct + refPct + petPct) / 100), hours = 12 + mb;
     var sess = rate * hours + (boost ? rate * Math.min(4, hours) : 0);
-    $('#o-ref').textContent = ref + (ref * 10 > 200 ? ' (max)' : ''); $('#o-tp').textContent = 'Lv ' + tp; $('#o-he').textContent = 'Lv ' + he; $('#o-mb').textContent = 'Lv ' + mb;
+    $('#o-ref').textContent = ref + (ref * 5 > 200 ? ' (max)' : ''); $('#o-tp').textContent = 'Lv ' + tp; $('#o-he').textContent = 'Lv ' + he; $('#o-mb').textContent = 'Lv ' + mb;
     [out.ref, out.tp, out.he, out.mb].forEach(function(r){ r.style.setProperty('--p', (r.value - r.min) / (r.max - r.min) * 100 + '%') });
     tween($('#r-rate'), 'rate', rate, 2); tween($('#r-sess'), 'sess', sess, 1); $('#r-hours').textContent = hours + 'h';
-    var base = 1, chr = charM - 1, mult = charM, parts = {base:base, char:chr, up:mult * upPct / 100, ref:mult * refPct / 100, pet:mult * petPct / 100};
+    var mult = BASE * charM, parts = {base:BASE, char:BASE * (charM - 1), up:mult * upPct / 100, ref:mult * refPct / 100, pet:mult * petPct / 100};
     Object.keys(parts).forEach(function(k){ $('#s-' + k).style.width = (parts[k] / rate * 100) + '%' });
   }
   calc();
